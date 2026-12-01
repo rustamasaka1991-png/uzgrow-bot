@@ -7,6 +7,9 @@
   "regions": [
     "syd1"
   ],
+  "crons": [
+    { "path": "/api/ping", "schedule": "0 3 * * *" }
+  ],
   "functions": {
     "api/*.ts": {
       "maxDuration": 60
